@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/dakshbeniwal/codemolde/sfml_phys/build",
+  "command": "/usr/bin/clang++ -isystem /opt/homebrew/opt/sfml/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/SFML_PHYS.dir/main.cpp.o -c /Users/dakshbeniwal/codemolde/sfml_phys/main.cpp",
+  "file": "/Users/dakshbeniwal/codemolde/sfml_phys/main.cpp",
+  "output": "/Users/dakshbeniwal/codemolde/sfml_phys/build/CMakeFiles/SFML_PHYS.dir/main.cpp.o"
+}
+]

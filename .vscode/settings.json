@@ -1,0 +1,13 @@
+{
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/**",
+        "/opt/homebrew/include",              // Boost + SFML includes
+        "/opt/homebrew/Cellar/sfml/2.6.1/include" 
+    ],
+    "C_Cpp.default.compilerPath": "/usr/bin/clang++",
+    "cmake.configureOnOpen": true,
+    "cmake.useCMakePresets": "always",
+    "files.associations": {
+        "fstream": "cpp"
+    }
+}

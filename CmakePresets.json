@@ -1,0 +1,29 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": "mac-debug",
+            "displayName": "Mac Debug",
+            "generator": "Ninja",
+            "binaryDir": "build",
+            "cacheVariables": {
+                "CMAKE_C_COMPILER": "/usr/bin/clang",
+                "CMAKE_CXX_COMPILER": "/usr/bin/clang++",
+                "CMAKE_BUILD_TYPE": "Debug",
+
+                "BOOST_ROOT": "/opt/homebrew",
+                "BOOST_INCLUDEDIR": "/opt/homebrew/include",
+                "BOOST_LIBRARYDIR": "/opt/homebrew/lib",
+                "Boost_NO_BOOST_CMAKE": "ON",
+
+                "SFML_DIR": "/opt/homebrew/Cellar/sfml/2.6.1/lib/cmake/SFML"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "mac-build",
+            "configurePreset": "mac-debug"
+        }
+    ]
+}

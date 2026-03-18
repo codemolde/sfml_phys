@@ -1,0 +1,3 @@
+/Users/dakshbeniwal/codemolde/sfml_phys/build/CMakeFiles/SFML_PHYS.dir
+/Users/dakshbeniwal/codemolde/sfml_phys/build/CMakeFiles/edit_cache.dir
+/Users/dakshbeniwal/codemolde/sfml_phys/build/CMakeFiles/rebuild_cache.dir
